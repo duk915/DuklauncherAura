@@ -2,7 +2,7 @@
 <resources>
     <style name="AppTheme.ZalithLauncher" parent="Theme.Material3.Light.NoActionBar">
         <item name="android:windowFullscreen">true</item>
-        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowContentOverlay">@null</item><item name="android:windowBackground">@drawable/duk_background</item>
     </style>
     <style name="AppTheme.SplashScreen" parent="@style/Theme.SplashScreen">
         <item name="postSplashScreenTheme">@style/AppTheme.ZalithLauncher</item>
